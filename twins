@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METRO | SAFARIE</title> 
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: white;
+            border-bottom: 1px solid #eee;
+        }
+        
+.navbar .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+        }
+
+        .navbar .icons i {
+            margin-left: 15px;
+            cursor: pointer;
+        }
+        /* BANNER */
+        .banner {
+            background-color: rgb(34, 20, 80);
+            color: white;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .banner h1 {
+            font-size: 50px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+        .banner button {
+            margin-top: 20px;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* PRODUCTS SECTION */
+        .products {
+            padding: 40px;
+        }
+
+        .products h2 {
+            margin-bottom: 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 30px;
+        }
+        .product {
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .price {
+            color: #666;
+        }
+
+        .soldout {
+            display: inline-block;
+            margin-top: 5px;
+            padding: 5px 12px;
+            background: #eee;
+            border-radius: 12px;
+            font-size: 14px;
+        }
+        </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar" style="background-color:#666;">
+        <img src="3d.png" alt="pt" style="width: 100px;"><div class="logo">METRO | SAFARIE</div>
+        <div class="links">
+            <a href="#">Accueil</a>
+            <a href="#">Catalogue</a>
+            <a href="https://www.instagram.com/_kvprimm/">Contact</a>
+        </div>
+        
+<div class="icons">
+            🔍  📞  🛒
+        </div>
+    </div>
+
+    <!-- BANNER -->
+    <div class="banner" style="background-image: url('banner.jpg');">
+        <h1>METRO | SAFARIE</h1>
+        <button>Shop all</button>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div style="background-color: black;">
+        <div class="products">
+        <h2>Produits</h2>
+
+        <div class="product-grid">
+        <div class="product">
+                <img src="rick.png" alt="pk" style="width: 100px;">
+                <p style="color: blueviolet;"><strong>RICK | SAFARI </strong></p>
+                <p class="price">250.00 dh</p>
+            </div>
+
+            <div class="product">
+                <img src="p7.png" alt="ppt">
+                <p style="color: blueviolet;"><strong>BMW | SAFARI</strong></p>
+                <p class="price">200.00</p>
+            </div>
+            <div class="product">
+                <img src="ks.png" alt="pp">
+                <p style="color: blueviolet;"><strong>BUGATI | SAFARI</strong></p>
+                <p class="price">200.00</p>
+            </div>
+
+            <div class="product">
+                <img src="p1.png" alt="pst">
+                <p style="color: blueviolet;"><strong>POESCHE / SAFARI</strong></p>
+                <p class="price">200.00</p>
+            </div>
+            <div class="product">
+                <img src="pk.png" alt="ppi">
+                <p style="color: blueviolet;"><strong>CORTIEZ | SAFARI </strong></p>
+                <p class="price">250.00 dh</p>
+            </div>
+            <div class="product">
+                <img src="p4.png" alt="ppi">
+                <p style="color: blueviolet;"><strong>METRO | SAFARI </strong></p>
+                <p class="price">199.00 dh</p>
+            </div>
+        </div>
+        <footer style="color: #eee;">
+    &copy; 2025 METRO | SAFARIE. Tous droits réservés.
+</footer>
+    </div>
+</body>
+</html>
